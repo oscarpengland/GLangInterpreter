@@ -1,0 +1,17 @@
+n 10 var;
+
+i 1 var;
+product 1 var;
+
+l1;
+
+product $product $i * var;
+
+i $i 1 + var;
+$i $n - 1 == ! Gl1 goto;
+
+$product disp;
+\n disp;
+rem rem;
+
+
